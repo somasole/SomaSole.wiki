@@ -1,0 +1,2 @@
+# How to add new workouts to the database
+**Note: This is really just for reference, I would definitely prefer you just give me the workout information and I can add the workouts myself, only because I have solid experience doing this and have a better idea of how to handle things when they go wrong in these cases.
